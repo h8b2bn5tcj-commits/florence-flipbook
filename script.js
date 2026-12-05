@@ -1,0 +1,1 @@
+const viewer=document.querySelector('#viewer');document.querySelectorAll('.photo').forEach(b=>b.addEventListener('click',()=>{viewer.querySelector('img').src=b.dataset.src;viewer.showModal()}));document.querySelector('#close').onclick=()=>viewer.close();viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
